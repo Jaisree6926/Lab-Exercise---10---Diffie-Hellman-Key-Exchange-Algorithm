@@ -4,14 +4,23 @@ To implement Diffie-Hellman Key Exchange Algorithm using Python.
 
 ## ALGORITHM 
 1.Select a prime number P and a primitive root G.
+
 2.Alice selects her private key a.
+
 3.Bob selects his private key b.
+
 4.Calculate Alice's public key using A = G^a mod P.
+
 5.Calculate Bob's public key using B = G^b mod P.
+
 6.Exchange the public keys.
+
 7.Calculate Alice's shared secret key using B^a mod P.
+
 8.Calculate Bob's shared secret key using A^b mod P.
+
 9.Compare both shared keys.
+
 10.If both keys are equal, key exchange is successful.
 
 
